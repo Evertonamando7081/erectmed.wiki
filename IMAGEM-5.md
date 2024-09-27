@@ -1,1 +1,1 @@
-![VEIO](https://github.com/user-attachments/assets/72fd258e-01cd-43da-bf70-dea22d6e1caa)
+![medicamento-generico-ems](https://github.com/user-attachments/assets/773b8dfd-0aba-4e12-801b-9274c61ab81a)
