@@ -1,1 +1,1 @@
-![clara-marco](https://github.com/user-attachments/assets/ad522ea7-0a33-44f0-975e-1b459a3472d9)
+![clara-marco](https://github.com/user-attachments/assets/751a8a52-fe96-4e70-a825-f3444ec2ab53)
