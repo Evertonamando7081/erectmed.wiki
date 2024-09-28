@@ -1,1 +1,1 @@
-![Impotencia-imagem](https://github.com/user-attachments/assets/001361da-11c9-4b41-803a-c8c9952dff92)
+![1](https://github.com/user-attachments/assets/a2c3d202-2987-46eb-9aec-c4a9033242ce)
